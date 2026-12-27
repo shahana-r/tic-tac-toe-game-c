@@ -138,18 +138,8 @@ The screenshots demonstrate:
 1. Initial game board.
 2. Player gameplay.
 3. Invalid input handling.
-4. Winning condition.
-5. Draw condition.
 
----
 
-## 👥 Team Members
-
-| S.No. | Name | Register Number |
-|---|---|---|
-| 1 | [Member 1 Name] | [Register Number] |
-| 2 | [Member 2 Name] | [Register Number] |
-| 3 | [Member 3 Name] | [Register Number] |
 
 ---
 
